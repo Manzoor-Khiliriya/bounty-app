@@ -1,16 +1,63 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# 🌟 Multi-Step Bounty Form — Assignment README
+## ■ Project Overview
+This project is a multi-step form flow with live validation, reusable components, and a clean React
+architecture.
+Features:
+- Step based form (1 → 2 → 3 → Confirmation → Result Page)
+- Live validation while typing
+- Reusable UI components (Button, Input, Card, etc.)
+- Organized folder structure with hooks, utils, context
+- Fully responsive UI
+## ■ Technology Stack
+- **React + Vite**
+- **Tailwind CSS**
+- **React Router**
+- **Context API**
+## ■ Folder Structure
+```
+/src
+│── App.jsx                # Main router configuration
+│── main.jsx               # React entry file
+│
+├── components/
+│   ├── Forms/
+│   │     ├── Input.jsx
+│   │     ├── Textarea.jsx
+│   │     ├── Dropdown.jsx
+│   │     ├── RadioGroup.jsx
+│   │     ├── Toggle.jsx
+│   │     └── Button.jsx
+│   └── Sidebar.jsx         # Step indicator sidebar
+│
+├── context/
+│   └── BountyContext.jsx   # Stores all multi-step state data
+│
+├── pages/
+│   ├── Step1Basic.jsx
+│   ├── Step2Rewards.jsx
+│   ├── Step3Backer.jsx
+│   ├── Confirmation.jsx
+│   ├── Result.jsx
+│   └── NotFound.jsx        # 404 fallback
+│
+├── utils/
+│   └── validators.js       # Step-wise validation functions
+│
+└── index.css           # Tailwind base styles
+```
+## ■ Setup & Run
+```
+npm install
+npm run dev
+```
+## ■ Production Build
+```
+npm run build
+npm run preview
+```
+## ■ Live Deployment
+👉 Live Demo: (https://bounty-app-six.vercel.app/)
+## ■ Assumptions / Notes
+- Form validates on typing + submit
+- User must complete all steps
+- State resets after result page
